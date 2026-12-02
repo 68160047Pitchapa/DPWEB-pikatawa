@@ -1,0 +1,45 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.parallax {
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img1 {
+    background-image: url("https://picsum.photos/id/1018/1920/1080");
+}
+
+.img2 {
+    background-image: url("https://picsum.photos/id/1015/1920/1080");
+}
+
+.black-block {
+    height: 400px;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    font-size: 24px;
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 18px 32px;
+    font-size: 26px;
+    letter-spacing: 3px;
+    border-radius: 5px;
+}
